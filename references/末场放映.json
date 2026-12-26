@@ -1,0 +1,50 @@
+{
+  "title": "末场放映",
+  "story": "小镇被海水淹没那晚，最后一名放映员决定把海倒放。",
+  "script": "内景，海边影院，暮色。浑水已经爬到银幕下缘。一只红纸船碰响后排靠右的椅背。放映窗里，老周听见这一声，低头看向倒片杆。他的拇指在磨亮的铜柄上停了一瞬，随即往回一扳。齿轮打了个空。光柱中，一滴水向上飞去。海水从空座间退回银幕，纸船留在椅面。老周没有出来。影院里，空椅上的纸船还在随他的呼吸轻轻动。",
+  "look": "从后排望向银幕，左侧琥珀壁灯，右侧青色天光。纸船是画面唯一的正红色。前半以低机位和机械声蓄势，水退时才见全厅。最后回到船，留下人的呼吸。",
+  "aspect": "16:9", "fps": 24, "project": "", "limit": null, "pilot": "S05",
+  "assets": [
+    {"id":"Hall","mode":"image","brief":"废旧影院。正中空白银幕，左壁三盏琥珀灯，右排高窗，水线接近蓝灰椅背顶端。","prompt":"One wide photographic still from the rear aisle of an empty coastal cinema. A blank ivory screen touches floodwater, rows of blue grey folding seats run toward it, three dim amber sconces on the left, cold dusk from high windows on the right. No signage. Fine 35mm grain."},
+    {"id":"Boat","mode":"image","brief":"小红纸船。左舷缺角，纸面有一条浅色折痕。","prompt":"Single object photograph, a palm-sized vermilion origami boat folded from wax paper. A torn left corner and one pale diagonal crease. Neutral background, diffuse side light, no words."},
+    {"id":"Zhou","mode":"image","brief":"老周。灰白寸头，靛蓝工装，右袖口补过白线。","prompt":"Chest-up photographic portrait of a fictional older East Asian projectionist with cropped grey hair, faded indigo work jacket and one white repair stitch on the right cuff. Side-lit from camera right, calm tired eyes, plain background."}
+  ],
+  "shots": [
+    {
+      "id":"S01","beat":"小船撞上座椅，让观众先听到危机","seconds":5,"use":3.5,"mode":"ingredients","refs":["Hall","Boat"],
+      "start":"后排望向空白银幕，蓝灰椅顶露出水面，左灯右窗。红纸船从画左漂入。","end":"船尖轻磕蓝灰椅背，左舷缺角可见。","cut":"船尖触椅时切到放映员听见声音，脆响延续。","exit":"tap",
+      "prompt":"Waterline close-up facing the screen inside @Hall. Keep the amber reflections left. The little @Boat drifts from left to right until its bow taps an exposed blue-grey seat back once. Static camera, shallow focus, wax paper stays folded. No visible lettering.",
+      "audio":"A hollow tap above low sloshing water, no dialogue or music."
+    },
+    {
+      "id":"S02","beat":"老周决定倒片","seconds":5,"use":4,"mode":"ingredients","refs":["Zhou"],"join":"tap",
+      "start":"老周在放映窗后，双眼朝画面右下方，右脸被冷光照亮。","end":"视线落向更低处的倒片杆，右肩向前移。","cut":"顺着视线切手部。","exit":"reach",
+      "prompt":"Tight three-quarter portrait of @Zhou in a dark projection booth. Cold screen flicker brushes his right cheek. He listens, then lowers his eyes toward a brass control below frame right. His right shoulder leans forward. Locked camera. Hold his gaze for one beat.",
+      "audio":"Old projector chatter and one inhale. No speech or score."
+    },
+    {
+      "id":"S03","beat":"铜杆越过卡点，放映机逆转","seconds":5,"use":3.5,"mode":"ingredients","refs":["Zhou"],"join":"reach",
+      "start":"从侧上方俯看，老周右手拇指抵住右侧黄铜短柄，靛蓝袖口白线可见。","panels":["右拇指压住短柄，手腕向左转，铜柄仍固定在弧槽中。","铜柄抵达左侧卡点，右手尚未松开。"],"end":"右手静止，铜柄停在左侧卡点。","avoid":"No second hand, no new switch and no cutaway.","cut":"以机械断声切光柱。","exit":"reverse",
+      "prompt":"Macro insert from above the projector. Only @Zhou's right hand and its repaired indigo cuff are in frame. His thumb rests on the single brass lever, then slides it from the right stop to the left along its curved slot. Hold at the left stop. Camera remains still. Unmarked metal.",
+      "audio":"One crisp detent click, a gap, then gears running in reverse. No speech or music."
+    },
+    {
+      "id":"S04","beat":"第一滴水逆着重力升起","seconds":4,"use":3,"mode":"text","join":"reverse",
+      "start":"暗室内，斜向下的放映光穿过灰尘，光束下方只有一滴透明水。","end":"水滴向上穿出光柱，尘埃仍缓慢向下飘。","cut":"顺水滴的上升方向切全景，拉开空间。","exit":"rise",
+      "prompt":"A single clear droplet suspended below a diagonal projector beam in a dark cinema. Locked close-up. The drop accelerates upwards through the shaft of light and vanishes above it while tiny dust motes drift down. Dense black shadows, warm beam. One uninterrupted shot.",
+      "audio":"Narrow whine of a reversing projector, no speech or music."
+    },
+    {
+      "id":"S05","beat":"银幕吸走了整个放映厅的水","seconds":8,"use":6.5,"mode":"ingredients","refs":["Hall","Boat"],"join":"rise",
+      "start":"正对银幕的后排大全景，三盏壁灯在左。浊水漫到椅背，近处右边一只红纸船。","panels":["水沿过道奔向银幕，座椅一排排露出。","最后一层水没入银幕下缘，船落到近处右侧的座面上。"],"end":"座椅和墙壁静止，空厅地面湿亮。红纸船留在近处右侧椅面。","avoid":"No people appear, no chairs bend, no second boat.","cut":"等椅子完全露出才切，保留半拍静止。","exit":"dry",
+      "prompt":"Symmetrical rear aisle wide shot of @Hall. Keep the three amber sconces on the left. A single @Boat floats above a near seat on the right. The entire flood rushes away from camera into the bottom edge of the white screen. Fixed seats emerge row by row. As the water falls the paper boat settles on that seat. Locked wide camera throughout. Hold on an empty wet room.",
+      "audio":"A rolling surge racing away into sudden quiet. No voices or music."
+    },
+    {
+      "id":"S06","beat":"呼吸声留下了放映员","seconds":5,"use":3.5,"mode":"ingredients","refs":["Boat","Hall"],"join":"dry",
+      "start":"近处右侧的湿椅上，缺角的红纸船还在。","end":"船沿微微颤动，背景中的银幕熄灭。","cut":"听完一次呼气后切黑。不要补解释字幕。",
+      "prompt":"Seat-level close-up in the now drained @Hall. @Boat rests intact on a wet blue-grey seat, torn corner on the left. One soft breath of air makes its paper edge flutter. The blurred screen behind it fades out. Keep the boat in focus.",
+      "audio":"One tired offscreen exhale in a vast empty auditorium, then silence. No words or music."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Flow 电影导演"
+  short_description: "把一句故事写成剧本与分镜，操控 Google Flow 拍摄、审片并剪成短片"
+  default_prompt: "用 $flowdirector 把「最后一班地铁开进了海底」拍成一部有结尾的电影短片。"
